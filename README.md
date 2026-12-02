@@ -28,7 +28,7 @@ Site statique en **HTML et CSS**, avec un petit script JavaScript pour le menu b
 | Tablette | `@media (min-width: 768px)` |
 | Ordinateur | `@media (min-width: 1024px)` |
 
-Les couleurs sont regroupées en variables CSS en haut du fichier.
+Les couleurs et la police (IBM Plex Sans) sont regroupées en variables CSS en haut du fichier.
 
 ## Modifier
 
