@@ -304,7 +304,7 @@ p {
 
 .hero__nom {
     margin-left: -0.05em; /* aligne optiquement le D avec le texte en dessous */
-    font-size: clamp(2.6rem, 6vw, 4.5rem);
+    font-size: clamp(2rem, 4vw, 3.25rem);
     font-weight: 900;
     line-height: 1;
     letter-spacing: -0.035em;
