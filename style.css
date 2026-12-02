@@ -320,12 +320,6 @@ p {
     letter-spacing: -0.01em;
 }
 
-.hero__intro {
-    max-width: 34rem;
-    color: var(--doux);
-    font-size: 0.956rem;
-}
-
 .hero__actions {
     display: flex;
     flex-wrap: wrap;
