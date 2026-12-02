@@ -304,10 +304,10 @@ p {
 
 .hero__nom {
     margin-left: -0.05em; /* aligne optiquement le D avec le texte en dessous */
-    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-size: clamp(1.75rem, 3vw, 2rem);
     font-weight: 900;
-    line-height: 1;
-    letter-spacing: -0.035em;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
 }
 
 .hero__metier {
